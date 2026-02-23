@@ -1,0 +1,45 @@
+.skills {
+  width: 100%;
+  padding: 40px 5%;
+  background: rgba(255, 255, 255, 0.05);
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  margin-bottom: 40px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  opacity: 0;
+  transform: translateY(50px);
+  animation: fadeUp 1s forwards;
+  padding-bottom: 80px;
+}
+
+.skill-item {
+  display: inline-block;
+  padding: 10px 20px;
+  margin: 10px;
+  border-radius: 50px; 
+  background: rgba(242, 169, 0, 0.2);
+  color: #f2a900;
+  font-weight: 600;
+  transition: transform 0.3s, background 0.3s;
+}
+
+.skill-item:hover {
+  transform: scale(1.1);
+  background: #f2a900;
+  color: #1a2a6c;
+}
+
+
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.skills h2 {
+  color: #f2a900;
+  border-bottom: 3px solid #f2a900;
+  display: inline-block;
+  margin-bottom: 20px;
+}
